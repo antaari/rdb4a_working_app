@@ -10,7 +10,7 @@ Il modello ER è stato realizzato con la piattaforma online gratuita draw.io. Il
 
 ### Sviluppi futuri
 
-Un possibile sviluppo consiste nella realizzazione di un modello ER e di un database SQL separati per il back-end, esplicitando l’adozione di un processo di sviluppo Agile basato su Scrum.
+Un possibile sviluppo consiste nella realizzazione di un modello ER e di un database SQL separati per il back-end di Officina, esplicitando l’adozione di un processo di sviluppo Agile basato su Scrum.
 
 ### Collaboratori e data
 
@@ -28,7 +28,7 @@ The ER model was created with the free online draw.io platform. The database was
 
 ### Future development
 
-A future extension could use a separate ER model and SQL database for the back end, explicitly documenting an Agile development process based on Scrum.
+A future extension could use a separate ER model and SQL database for the back end of Officina, explicitly documenting an Agile development process based on Scrum.
 
 ### Contributors and date
 
